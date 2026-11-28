@@ -51,6 +51,20 @@ H3 {
 	FONT-WEIGHT: bold;
 }
 
+.publication-group {
+	FONT-SIZE: 16px;
+	MARGIN: 14px 0px 8px 0px;
+}
+
+.selected-publications {
+	MARGIN-TOP: 4px;
+}
+
+.publication-resources {
+	DISPLAY: inline-block;
+	MARGIN-TOP: 2px;
+}
+
 P {
 	MARGIN: 10px 40px 10px 10px;
 }
@@ -121,6 +135,12 @@ TD {
 	TEXT-ALIGN: center;
 	WIDTH: 25px;
 	BACKGROUND-COLOR: #e2eff9;
+}
+
+.paper-icon {
+	DISPLAY: inline-block;
+	FONT-SIZE: 15px;
+	LINE-HEIGHT: 1;
 }
 
 a:link {
